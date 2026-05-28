@@ -28,3 +28,8 @@ style = "Bold Italic"
 import = [
   "~/.config/alacritty/catppuccin-mocha.toml"
 ]
+
+[mouse]
+bindings = [
+    { mouse = "Right", action = "Paste" }
+]
